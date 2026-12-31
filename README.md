@@ -4,6 +4,11 @@ No Linux: `kernel.img` boots directly from the Raspberry Pi firmware, starts a
 PowerPC emulator (SheepShaver core, kpx_cpu interpreter) and boots
 Mac OS 9.0.4. Video goes out over mini-HDMI.
 
+![macos9rpi starting up: boot messages, the Mac OS 9 welcome screen, then the desktop](docs/boot.gif)
+
+*Starting up in QEMU's Raspberry Pi Zero emulation. The boot messages play in
+real time, the rest is sped up 6×.*
+
 ## What you need (not included)
 
 This repository contains no Apple software. You need to supply two files
